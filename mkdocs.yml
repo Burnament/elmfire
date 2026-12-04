@@ -4,6 +4,7 @@ site_url: https://burnament.github.io/elmfire/
 repo_url: https://github.com/Burnament/elmfire
 repo_name: Burnament/elmfire
 nav:
+  - Agents: agents.md
   - Overview: index.md
   - Model guide: model.md
   - Research & citations: literature.md
@@ -13,6 +14,7 @@ nav:
   - Coordination: coordination.md
   - Import ELMFIRE: elmfire-import.md
   - Operations: operations.md
+  - Public dashboard: https://burnament.github.io/public_dashboard/
 theme:
   name: material
   features:
