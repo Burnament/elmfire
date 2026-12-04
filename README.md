@@ -1,9 +1,14 @@
-# Burnament · fire model repository template
+# Burnament · ELMFIRE
 
-A shared foundation for a tournament of fire models: different engines and inputs,
-one reproducible run manifest and one perimeter-through-time comparison table.
-This checkout provides working contract tools and synthetic fixtures. It does **not**
-include ELMFIRE or any other fire simulator, real fire data, or deployed cloud resources.
+The Eulerian Level set Model of FIRE spread tracks wildfire growth across geospatial landscapes. Chris Lautenberger developed the model; its applications include fire reconstruction, forecasting and landscape risk ensembles.
+
+This repository houses the Burnament integration and documentation for **ELMFIRE**.
+It currently contains shared contract tools and synthetic fixtures; the upstream
+simulator and real model runs are not bundled.
+
+Read the [model guide](docs/model.md) for formulation, native inputs/outputs, upstream
+setup, access terms and limitations, and the [literature review](docs/literature.md)
+for foundational publications, references and citing works.
 
 ```sh
 python -m venv .venv
@@ -31,12 +36,13 @@ eligible for tournament analysis.
 | `infra/` | Cloud execution and data lake conventions |
 | `docs/` | Human-readable website source |
 
-Start with [the model onboarding guide](docs/getting-started.md), then implement the
+Start with [the ELMFIRE onboarding guide](docs/getting-started.md), then implement the
 [adapter and comparison contract](docs/contract.md). See [operations](docs/operations.md)
 for CI, cloud, security and template maintenance. Decisions are in [CHANGELOG.md](CHANGELOG.md).
 
-For each derived repository, change `model_id`, model setup instructions, container
-runtime and MkDocs identity. Keep the contract version consistent across repositories.
+Use `elmfire` for real model manifests. The shared example intentionally remains
+`synthetic`. Native engine integration is described in [the model guide](docs/model.md).
+Keep the contract version consistent across repositories.
 Enable GitHub Pages under Settings → Pages → Source: GitHub Actions. Deployments run
 from `main`; no separate Sites hosting is required. Use branch protection to require
 CI before merging and configure dependency/security alerts in repository settings.

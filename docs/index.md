@@ -1,17 +1,26 @@
-<div class="eyebrow">BURNAMENT / MODEL REPOSITORY TEMPLATE</div>
+<div class="eyebrow">BURNAMENT / ELMFIRE</div>
 
-# Different fire models.<br>Shared evidence.
+# ELMFIRE
 
-Compare how simulated fires grow, one perimeter at a time. This repository connects
-model-specific computation to a common record of inputs, geometry and reproducibility.
+**Level-set landscape spread.** The Eulerian Level set Model of FIRE spread tracks wildfire growth across geospatial landscapes. Chris Lautenberger developed the model; its applications include fire reconstruction, forecasting and landscape risk ensembles.
 
-[Run the example](getting-started.md){ .md-button .md-button--primary }
-[Read the contract](contract.md){ .md-button }
+[Model guide](model.md){ .md-button .md-button--primary }
+[Research & citations](literature.md){ .md-button }
 
-!!! info "Template status · synthetic demonstration"
-    No fire simulator or real observations are bundled. Example polygons demonstrate
-    the pipeline; they do not measure model skill. Cloud execution and lake uploads
-    require configuration in each model repository.
+## How this model works
+
+An Eulerian level-set front propagates using configured surface and crown-fire relationships. The numerical front tracker and the empirical spread law are separate choices; record both for every experiment.
+
+**Comparison context.** Results depend on fuel mapping, forcing and selected spread formulations. Do not infer resolved combustion or atmospheric feedback from the level-set solver. Separate baseline ELMFIRE from optional WUI extensions.
+
+[Upstream documentation and software](model.md#authoritative-starting-points)
+
+!!! info "Integration status · shared tools ready"
+    This is the Burnament model integration repository, separate from upstream
+    ELMFIRE. Native simulator execution is not implemented here. The example below
+    uses synthetic polygons and does not measure ELMFIRE skill.
+
+[Run the contract example](getting-started.md) · [Read the shared contract](contract.md)
 
 ## From inputs to comparison
 
@@ -35,7 +44,7 @@ model-specific computation to a common record of inputs, geometry and reproducib
 
 </div>
 
-## A visible chain of evidence
+## Synthetic interchange demonstration
 
 The demonstration grows a square from 100 to 300 metres on a side. Its area increases
 from 10,000 to 90,000 m² while its perimeter increases from 400 to 1,200 m.
@@ -51,4 +60,4 @@ The shared layer produces comparable metrics and a provenance-preserving bundle.
 The tournament analysis must also match scenario, observation time, resolution and
 measurement conventions before drawing conclusions.
 
-[Set up a model repository](getting-started.md) · [Data lake and operations](operations.md)
+[Set up this model integration](getting-started.md) · [Data lake and operations](operations.md)

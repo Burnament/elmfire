@@ -1,7 +1,12 @@
-site_name: Burnament
-site_description: Reproducible fire models, shared perimeter evidence.
+site_name: "Burnament · ELMFIRE"
+site_description: "ELMFIRE model context, literature and Burnament integration."
+site_url: https://burnament.github.io/elmfire/
+repo_url: https://github.com/Burnament/elmfire
+repo_name: Burnament/elmfire
 nav:
   - Overview: index.md
+  - Model guide: model.md
+  - Research & citations: literature.md
   - Get started: getting-started.md
   - Shared contract: contract.md
   - Examples & QA: examples.md

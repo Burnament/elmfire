@@ -1,0 +1,45 @@
+openalex_id,doi,title,year,authors
+https://openalex.org/W2102624696,https://doi.org/10.5194/nhess-14-1491-2014,Forecasting wind-driven wildfires using an inverse modelling approach,2014,Oriol Rios; Wolfram Jahn; Guillermo Rein
+https://openalex.org/W1967370340,https://doi.org/10.1016/j.firesaf.2013.08.014,Wildland fire modeling with an Eulerian level set method and automated calibration,2013,Chris Lautenberger
+https://openalex.org/W2626361481,https://doi.org/10.2737/pnw-gtr-875,ArcFuels10 system overview,2013,Nicole M. Vaillant; Alan A. Ager; John Anderson
+https://openalex.org/W2626758376,https://doi.org/10.2737/pnw-gtr-877,ArcFuels User Guide and Tutorial: for use with ArcGIS 9,2013,Nicole M. Vaillant; Alan A. Ager; John Anderson; Lauren Miller
+https://openalex.org/W1970580850,https://doi.org/10.1016/j.landurbplan.2013.06.011,A national approach for integrating wildfire simulation modeling into Wildland Urban Interface risk assessments within the United States,2013,Jessica R. Haas; David E. Calkin; Matthew P. Thompson
+https://openalex.org/W2020785630,https://doi.org/10.1016/j.proci.2012.06.090,Regional-scale simulations of wildland fire spread informed by real-time flame front observations,2012,Mélanie C. Rochoux; Blaise Delmotte; Bénédicte Cuenot; Sophie Ricci; Arnaud Trouvé
+https://openalex.org/W1965414357,https://doi.org/10.1016/j.advengsoft.2011.12.005,Forecasting fire dynamics using inverse computational fluid dynamics and tangent linearisation,2012,Wolfram Jahn; Guillermo Rein; Jose Luis Torero
+https://openalex.org/W2037018162,https://doi.org/10.1016/j.jocs.2012.06.002,Dynamic Data-Driven Genetic Algorithm for forest fire spread prediction,2012,Mónica Malén Denham; Kerstin Wendt; Germán Bianchini; Ana Cortés; Tomàs Margalef
+https://openalex.org/W2127558008,https://doi.org/10.1016/j.procs.2012.04.119,Assimilation of Perimeter Data and Coupling with Fuel Moisture in a Wildland Fire–Atmosphere DDDAS,2012,Jan Mandel; Jonathan Beezley; Adam Krzysztof Kochanski; Volodymyr Y. Kondratenko; Minjeong Kim
+https://openalex.org/W2164348122,https://doi.org/10.1071/wf11114,A review of recent advances in risk analysis for wildfire management,2012,Carol Miller; Alan A. Ager
+https://openalex.org/W142581770,https://doi.org/10.5642/cguetd/72,A Fire Simulation Model for Heterogeneous Environments Using the Level Set Method,2012,Shin-en Lo
+https://openalex.org/W2143636346,,Reaction diffusion equations and numerical wildland fire models,2011,Minjeong Kim
+https://openalex.org/W2053906482,https://doi.org/10.1016/j.foreco.2011.06.011,Post-fire analysis of pre-fire mapping of fire-risk: A recent case study from Mt. Carmel (Israel),2011,Shlomit Paz; Yohay Carmel; Faris Jahshan; Maxim Shoshany
+https://openalex.org/W1483839007,https://doi.org/10.5194/gmd-4-591-2011,Coupled atmosphere-wildland fire modeling with WRF 3.3 and SFIRE 2011,2011,Jan Mandel; Jonathan Beezley; Adam Krzysztof Kochanski
+https://openalex.org/W1997413233,https://doi.org/10.1016/j.firesaf.2010.10.001,Forecasting fire growth using an inverse zone modelling approach,2010,Wolfram Jahn; Guillermo Rein; Jose Luis Torero
+https://openalex.org/W1983520334,https://doi.org/10.1016/j.camwa.2008.10.089,Modeling wildland fire propagation with level set methods,2009,Vivien Mallet; David Elliot Keyes; Francis E. Fendell
+https://openalex.org/W1988713966,https://doi.org/10.1071/wf08088,"LANDFIRE: a nationally consistent vegetation, wildland fire, and fuel assessment",2009,Matthew G. Rollins
+https://openalex.org/W3007932751,https://doi.org/10.2737/rmrs-gtr-220,"Guidebook on LANDFIRE fuels data acquisition, critique, modification, maintenance, and model calibration",2009,Richard D. Stratton
+https://openalex.org/W122083071,https://doi.org/10.6028/nist.tn.1611,Fire-front propagation using the level set method,2009,Ronald G. Rehm
+https://openalex.org/W2027743011,https://doi.org/10.1071/wf08087,A simple model for wind effects of burning structures and topography on wildland–urban interface surface-fire propagation,2009,Ronald G. Rehm; William Mell
+https://openalex.org/W2200246263,,Phoenix: Development and Application of a Bushfire Risk Management Tool,2008,Kevin G. Tolhurst; Brett Shields; Derek Chong
+https://openalex.org/W2037849909,https://doi.org/10.1016/j.foreco.2008.09.039,Assessing fire risk using Monte Carlo simulations of fire spread,2008,Yohay Carmel; Shlomit Paz; Faris Jahashan; Maxim Shoshany
+https://openalex.org/W2020700353,https://doi.org/10.1016/j.ecolmodel.2008.10.022,A method for mapping fire hazard and risk across multiple scales and its application in fire management,2008,Robert E. Keane; Stacy A. Drury; Eva C. Karau; Paul F. Hessburg; Keith M. Reynolds
+https://openalex.org/W2130013497,https://doi.org/10.1890/06-1128.1,HUMAN INFLUENCE ON CALIFORNIA FIRE REGIMES,2007,Alexandra D. Syphard; Volker Christian Radeloff; Jon E. Keeley; Todd J. Hawbaker; Murray K. Clayton; Susan I. Stewart; Roger B. Hammer
+https://openalex.org/W2021350270,https://doi.org/10.1016/j.jcp.2007.01.037,A time-split nonhydrostatic atmospheric model for weather research and forecasting applications,2007,William C. Skamarock; Joseph B. Klemp
+https://openalex.org/W2157328663,https://doi.org/10.1016/j.firesaf.2005.12.004,The application of a genetic algorithm to estimate material properties for fire modeling from bench-scale fire test data,2006,Chris Lautenberger; Guillermo Rein; Carlos Fernandez-Pello
+https://openalex.org/W2133465997,https://doi.org/10.1016/j.firesaf.2006.01.005,On the trajectories of embers initially elevated or lofted by small scale ground fire plumes in high winds,2006,Ralph A. Anthenien; Stephen D. Tse; A. Carlos Fernandez‐Pello
+https://openalex.org/W1580078593,,An Overview of FlamMap Fire Modeling Capabilities,2006,Mark A. Finney
+https://openalex.org/W2122564685,,A wildfire risk modeling system for evaluating landscape fuel treatment strategies,2006,Alan A. Ager; Mark A. Finney; Andrew McMahan
+https://openalex.org/W2163225772,https://doi.org/10.1016/j.foreco.2005.01.029,"Wildland fire hazard and risk: Problems, definitions, and context",2005,Colin C. Hardy
+https://openalex.org/W1571411223,https://doi.org/10.2737/rmrs-gtr-153,Standard fire behavior fuel models: a comprehensive set for use with Rothermel's surface fire spread model,2005,Joe H. Scott; Robert E. Burgan
+https://openalex.org/W2123501637,https://doi.org/10.1139/x05-085,Development and testing of models for predicting crown fire rate of spread in conifer forest stands,2005,Miguel G. Cruz; Martin E. Alexander; Ronald H. Wakimoto
+https://openalex.org/W1997053049,https://doi.org/10.1071/wf02005,Modification of the Fosberg fire weather index to include drought,2002,Scott L. Goodrick
+https://openalex.org/W2501170960,https://doi.org/10.1016/b978-012386660-8/50008-8,Wind-Aided Fire Spread,2001,Francis E. Fendell; M.F. Wolff
+https://openalex.org/W2162886934,https://doi.org/10.1139/x00-032,Prediction of diurnal change in 10-h fuel stick moisture content,2000,Ralph M. Nelson
+https://openalex.org/W2050964926,https://doi.org/10.1016/s0379-7112(97)00050-7,On the flight paths of metal particles and embers generated by power lines in high winds—a potential source of wildland fires,1998,Stephen D. Tse; A. Carlos Fernandez‐Pello
+https://openalex.org/W1999244633,https://doi.org/10.1073/pnas.93.4.1591,A fast marching level set method for monotonically advancing fronts.,1996,James A. Sethian
+https://openalex.org/W1973587845,https://doi.org/10.1071/wf9950063,A General Mathematical Framework for Modeling Two-Dimensional Wildland Fire Spread,1995,GD Richards
+https://openalex.org/W1555798574,https://doi.org/10.2737/int-rp-438,Predicting behavior and size of crown fires in the northern Rocky Mountains,1991,Richard C. Rothermel
+https://openalex.org/W2338265616,https://doi.org/10.5962/bhl.title.69035,Predicting wind-driven wild land fire size and shape /,1983,"Hal E. Anderson; Intermountain Forest and Range Experiment Station (Ogden, Utah)"
+https://openalex.org/W2492831812,https://doi.org/10.5962/bhl.title.68710,Estimating windspeeds for predicting wildland fire behavior /,1979,"Frank A. Albini; Robert G. Baughman; Intermountain Forest and Range Experiment Station (Ogden, Utah)"
+https://openalex.org/W2163324173,https://doi.org/10.1139/x77-004,Conditions for the start and spread of crown fire,1977,C. E. Van Wagner
+https://openalex.org/W133894003,,Estimating wildfire behavior and effects,1976,Frank A. Albini
+https://openalex.org/W7024896763,,Metadata unavailable,,
