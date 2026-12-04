@@ -1,110 +1,24 @@
-# UI Examples
+# Synthetic example and QA
 
-This page contains small, copyable patterns that are compatible with a standard MkDocs + Material setup.
+The bundled example contains square snapshots at 0, 60 and 120 seconds in EPSG:32613.
+It is generated geometry, with no real input data and no simulation claim.
 
-## Hoverable button
+![Perimeter versus area for synthetic square snapshots.](assets/perimeter-area.svg)
 
-Use this for a small call-to-action with a subtle hover effect.
+| Time (s) | Area (m²) | Perimeter (m) | P/A (m⁻¹) |
+| --- | --- | --- | --- |
+| 0 | 10,000 | 400 | 0.0400 |
+| 60 | 40,000 | 800 | 0.0200 |
+| 120 | 90,000 | 1,200 | 0.0133 |
 
-[Back to Home](index.md){ .md-button .oasis-hover-button }
-
-```md
-[Back to Home](index.md){ .md-button .oasis-hover-button }
+```sh
+firebench normalize examples/run.json examples/perimeters.geojson results/example
 ```
 
-## Responsive iframe embed
+The generated QA report passes manifest validation, CRS matching, unique elapsed times,
+valid polygons and positive area for all three snapshots. Run the command to generate a
+fresh report; this page describes the fixture rather than live tournament results.
 
-Use this wrapper to keep embedded content responsive.
-
-<div class="oasis-embed">
-  <iframe
-    title="OpenStreetMap example embed"
-    src="https://www.openstreetmap.org/export/embed.html?bbox=-105.3%2C39.9%2C-104.9%2C40.1&amp;layer=mapnik"
-    loading="lazy"
-    allowfullscreen>
-  </iframe>
-</div>
-
-```html
-<div class="oasis-embed">
-  <iframe
-    title="OpenStreetMap example embed"
-    src="https://www.openstreetmap.org/export/embed.html?bbox=-105.3%2C39.9%2C-104.9%2C40.1&amp;layer=mapnik"
-    loading="lazy"
-    allowfullscreen>
-  </iframe>
-</div>
-```
-
-## Card grid
-
-Use card grids to present parallel links or content categories.
-
-<div class="grid cards" markdown>
-
-- **Guide**
-
-  ---
-
-  Link short onboarding content.
-
-- **Workflow**
-
-  ---
-
-  Summarize repeatable project steps.
-
-- **Reference**
-
-  ---
-
-  Point to key files and definitions.
-
-</div>
-
-```md
-<div class="grid cards" markdown>
-
-- **Guide**
-
-  ---
-
-  Link short onboarding content.
-
-- **Workflow**
-
-  ---
-
-  Summarize repeatable project steps.
-
-- **Reference**
-
-  ---
-
-  Point to key files and definitions.
-
-</div>
-```
-
-## Content tabs
-
-Use tabs when two or three variants should live in one place.
-
-=== "Python"
-
-    ```python
-    print("Hello from Python")
-    ```
-
-=== "R"
-
-    ```r
-    print("Hello from R")
-    ```
-
-## Admonition
-
-Use callouts for important notes or caution points.
-
-!!! tip
-    Keep examples short and focused so future contributors can copy and adapt them quickly.
+The test suite verifies these exact area/perimeter values, hole boundaries, MultiPolygon
+support and rejection cases. Add a real engine example here only with input provenance,
+run identity, QA status and a clear explanation of scientific limitations.

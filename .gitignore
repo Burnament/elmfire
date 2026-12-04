@@ -49,3 +49,21 @@ rsconnect/
 
 # macOS
 .DS_Store
+
+# Python, generated site and local simulation artifacts
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+site/
+dist/
+build/
+.env
+/data/*
+!/data/README.md
+/results/*
+!/results/README.md
+.playwright-mcp/

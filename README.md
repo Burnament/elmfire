@@ -1,50 +1,47 @@
-# Research Project Template
+# Burnament · fire model repository template
 
-This repository is a **minimal template for research and data science projects** that combine code, documentation, and a project website.
+A shared foundation for a tournament of fire models: different engines and inputs,
+one reproducible run manifest and one perimeter-through-time comparison table.
+This checkout provides working contract tools and synthetic fixtures. It does **not**
+include ELMFIRE or any other fire simulator, real fire data, or deployed cloud resources.
 
-It includes:
-
-* a clean project structure (`src`, `data`, `docs`, `tests`, etc.)
-* a documentation website built with **MkDocs + Material**
-* automatic deployment to **GitHub Pages** using GitHub Actions
-* development history files (changelog, roadmap, dev log)
-* an `AGENTS.md` file with guidance for AI coding agents
-
-The website is built from the `docs/` folder and automatically deployed when changes are pushed.
-
----
-
-# Enable the Website
-
-After creating a repository from this template you must enable GitHub Pages once.
-
-1. Go to **Settings → Pages**
-2. Under **Build and deployment**, choose
-   **Source: GitHub Actions**
-
-The site will then deploy automatically on push.
-
-Your site will appear at:
-
-```
-https://<your-username>.github.io/<repository-name>/
-```
-
----
-
-# Preview Locally
-
-```
-pip install mkdocs mkdocs-material
+```sh
+python -m venv .venv
+source .venv/bin/activate
+pip install -e '.[dev,elmfire]'
+firebench validate examples/run.json
+firebench normalize examples/run.json examples/perimeters.geojson results/demo
+pytest
 mkdocs serve
 ```
 
-Then open:
+`results/demo` contains polygons, metrics, the original manifest and QA. Use a fresh
+output directory for every run. The example uses placeholder provenance and is not
+eligible for tournament analysis.
 
-```
-http://127.0.0.1:8000
-```
+| Location | Purpose |
+| --- | --- |
+| `src/firebench/` | Shared validation, normalization CLI and packaged JSON Schema |
+| `src/elmfire_adapter/` | Optional model-specific historical raster importer |
+| `examples/` | Small synthetic inputs; no external data |
+| `tests/` | Contract, geometry, metrics and CLI checks; 90% coverage floor |
+| `data/` | Local staged inputs (ignored); manifests carry provenance |
+| `results/` | Local immutable run bundles (ignored) |
+| `containers/model/` | Non-root baseline container; customize for the engine |
+| `infra/` | Cloud execution and data lake conventions |
+| `docs/` | Human-readable website source |
 
----
+Start with [the model onboarding guide](docs/getting-started.md), then implement the
+[adapter and comparison contract](docs/contract.md). See [operations](docs/operations.md)
+for CI, cloud, security and template maintenance. Decisions are in [CHANGELOG.md](CHANGELOG.md).
 
-Use **"Use this template"** on GitHub to start a new project.
+For each derived repository, change `model_id`, model setup instructions, container
+runtime and MkDocs identity. Keep the contract version consistent across repositories.
+Enable GitHub Pages under Settings → Pages → Source: GitHub Actions. Deployments run
+from `main`; no separate Sites hosting is required. Use branch protection to require
+CI before merging and configure dependency/security alerts in repository settings.
+
+Tournament direction comes from the separate
+[administration repository](https://github.com/Burnament/administration-). See
+[request/return coordination](docs/coordination.md) and the
+[historical ELMFIRE importer](docs/elmfire-import.md).
