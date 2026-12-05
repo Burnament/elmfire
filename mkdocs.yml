@@ -4,6 +4,7 @@ site_url: https://burnament.github.io/elmfire/
 repo_url: https://github.com/Burnament/elmfire
 repo_name: Burnament/elmfire
 nav:
+  - Native execution and accounting: native.md
   - Agents: agents.md
   - Overview: index.md
   - Model guide: model.md

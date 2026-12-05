@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0.0",
+  "model_id": "elmfire",
+  "status": "native-smoke-verified",
+  "source_repository": "lautenberger/elmfire",
+  "engine_commit": "f4927b7ce68cb74eb0eb117085cc920782c8644e",
+  "scope": "adapted idealized 64\u00d764 constant-fuel smoke",
+  "access": "public source/release or official platform setup",
+  "native_case": "config/native-case.json",
+  "benchmark_ready": false,
+  "parameter_inventory_complete": false,
+  "accepted_runs": 0
+}

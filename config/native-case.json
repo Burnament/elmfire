@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0.0",
+  "model_id": "elmfire",
+  "purpose": "native-smoke",
+  "scenario_id": "adapted-idealized-gr2-64x64",
+  "engine_commit": "f4927b7ce68cb74eb0eb117085cc920782c8644e",
+  "hardware_id": "local-apple-arm64",
+  "cwd": "{output}",
+  "argv": [
+    "{engine_root}/build/linux/elmfire/elmfire",
+    "{engine_root}/burnament-smoke-inputs/elmfire.data"
+  ],
+  "expected_outputs": [
+    "time_of_arrival*.bil"
+  ],
+  "parameter_inventory": {
+    "coverage": "declared-only; engine defaults not exhaustively expanded",
+    "entries": [
+      {
+        "name": "nx",
+        "kind": "fixed",
+        "dimensions": 1
+      },
+      {
+        "name": "ny",
+        "kind": "fixed",
+        "dimensions": 1
+      },
+      {
+        "name": "cellsize",
+        "kind": "fixed",
+        "dimensions": 1
+      },
+      {
+        "name": "ws",
+        "kind": "fixed",
+        "dimensions": 1
+      },
+      {
+        "name": "wd",
+        "kind": "fixed",
+        "dimensions": 1
+      },
+      {
+        "name": "m1",
+        "kind": "fixed",
+        "dimensions": 1
+      },
+      {
+        "name": "m10",
+        "kind": "fixed",
+        "dimensions": 1
+      },
+      {
+        "name": "m100",
+        "kind": "fixed",
+        "dimensions": 1
+      },
+      {
+        "name": "fbfm",
+        "kind": "fixed",
+        "dimensions": 1
+      },
+      {
+        "name": "lh_moisture",
+        "kind": "fixed",
+        "dimensions": 1
+      },
+      {
+        "name": "lw_moisture",
+        "kind": "fixed",
+        "dimensions": 1
+      },
+      {
+        "name": "time_stop",
+        "kind": "fixed",
+        "dimensions": 1
+      },
+      {
+        "name": "x_ign",
+        "kind": "fixed",
+        "dimensions": 1
+      },
+      {
+        "name": "y_ign",
+        "kind": "fixed",
+        "dimensions": 1
+      },
+      {
+        "name": "t_ign",
+        "kind": "fixed",
+        "dimensions": 1
+      }
+    ]
+  },
+  "data_coverage": "declared-generated-case; engine defaults not audited",
+  "datasets": [
+    {
+      "dataset_id": "burnament-idealized-constant-landscape",
+      "version": "smoke-v1",
+      "role": "model-input",
+      "files": [
+        "burnament-smoke-inputs/landscape.tif",
+        "burnament-smoke-inputs/ws.tif",
+        "burnament-smoke-inputs/wd.tif",
+        "burnament-smoke-inputs/m1.tif",
+        "burnament-smoke-inputs/m10.tif",
+        "burnament-smoke-inputs/m100.tif",
+        "burnament-smoke-inputs/adj.tif",
+        "burnament-smoke-inputs/phi.tif",
+        "burnament-smoke-inputs/elmfire.data"
+      ]
+    }
+  ],
+  "output_directories": [
+    "scratch"
+  ],
+  "device": "cpu",
+  "cache_state": "uncontrolled"
+}
