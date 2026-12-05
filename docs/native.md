@@ -35,3 +35,11 @@ rank. Review and complete the defaults/learned-parameter inventory first.
 Use [data_supply](https://burnament.github.io/data_supply/) for bounded common
 inputs and source receipts. Keep future FIRED geometry and completed-fire VASE
 properties in evaluation, apart from predictive inputs.
+
+## Reproduce the local idealized smoke
+
+The ignored `.local/engine` checkout is pinned to `f4927b7ce68cb74eb0eb117085cc920782c8644e`. On the tested Apple ARM host, build from `build/linux/elmfire` with Homebrew MPI/GFortran and GDAL; the upstream `-unroll` flag was omitted because it caused a linker error. The successful make command used `FFLAGS=-O2 -frecord-marker=4 -ffree-line-length-none -cpp -ffpe-summary=none`, `ELMFIRE_FCOMPL_MPI_GNU=mpifort` and the upstream object list/preprocessor definitions. No solver source was changed.
+
+`automation/prepare_smoke.py` generates the 64×64 constant-GR2 landscape and forcing rasters from `automation/smoke-namelist.in` into a fresh engine's `burnament-smoke-inputs`; it needs NumPy/rasterio. This is an idealized software case, not observed data. ELMFIRE writes its built-in fuel table at runtime. `config/native-case.json` runs 600 simulated seconds and requires arrival output. Run `python automation/run_native.py --output results/NEW-ID`. Existing files are preserved. The recorded run had 34 valid arrival cells, including 33 with positive arrival time. [Sanitized smoke receipt](https://github.com/Burnament/elmfire/blob/main/evidence/native-smoke.json) records measured costs and incomplete inventories; it is not an accepted tournament submission.
+
+The pinned license is AGPL text plus Commons Clause, with separate commercial terms; see the admin license review before publishing an engine image or hosted service.

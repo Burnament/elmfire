@@ -26,7 +26,7 @@ not a ELMFIRE simulation or a measure of predictive accuracy.
 
 Follow the upstream Linux installation guide, pin a release or commit, and build with the documented compiler, MPI and GDAL dependencies. Run an upstream verification case before preparing a tournament scenario.
 
-**Access and rights.** Upstream ELMFIRE is published under EPL-2.0. Verify the license and redistribution terms at the pinned revision and separately license input data.
+**Access and rights.** The inspected revision `f4927b7` contains AGPL-3.0 text with Commons Clause v1.0 and separate commercial terms. Earlier EPL-2.0 descriptions do not describe this revision. See the [admin license review](https://burnament.github.io/administration-/licenses/). Verify the license and redistribution terms at the pinned revision and separately license input data.
 
 These are upstream setup requirements, not an automated installation supplied here.
 Keep the simulator separate from the shared Python contract package. The baseline
@@ -51,8 +51,7 @@ configuration, hardware, runtime and input provenance for real runs.
    then return a provenance-preserving bundle through [coordination](coordination.md).
 
 **Current implementation:** shared validation, polygon normalization and request/return
-handling exist. Native ELMFIRE execution and an end-to-end ELMFIRE adapter have not
-been implemented or scientifically validated here.
+handling exist. A pinned native idealized smoke case now executes locally; see [native setup](native.md). A historical tournament adapter and scientific validation remain pending.
 
 An existing [historical ELMFIRE raster importer](elmfire-import.md) stages arrival
 rasters, but does not execute ELMFIRE or establish the archive’s provenance.

@@ -1,0 +1,189 @@
+{
+  "schema_version": "1.0.0",
+  "model_id": "elmfire",
+  "scenario_id": "adapted-idealized-gr2-64x64",
+  "purpose": "native-smoke",
+  "timestamp": "2026-12-05T16:33:29.146808+00:00",
+  "engine_commit": "f4927b7ce68cb74eb0eb117085cc920782c8644e",
+  "engine_dirty": true,
+  "engine_patch_sha256": null,
+  "executable_sha256": "69f30fd3bb4b6c2d4cb9a6a4ca5a8e8983bccb0d828efa3fe5f81c7e15f9ddfa",
+  "argv": [
+    "{engine_root}/build/linux/elmfire/elmfire",
+    "{engine_root}/burnament-smoke-inputs/elmfire.data"
+  ],
+  "environment": {},
+  "status": "completed",
+  "exit_code": 0,
+  "timed_out": false,
+  "missing_outputs": [],
+  "accounting": {
+    "schema_version": "1.0.0",
+    "review_status": "pending",
+    "parameters": {
+      "coverage": "declared-only; engine defaults not exhaustively expanded",
+      "active_scalar_count": null,
+      "calibrated_scalar_count": null,
+      "declared_scalar_count": 15,
+      "entries": [
+        {
+          "name": "nx",
+          "kind": "fixed",
+          "dimensions": 1
+        },
+        {
+          "name": "ny",
+          "kind": "fixed",
+          "dimensions": 1
+        },
+        {
+          "name": "cellsize",
+          "kind": "fixed",
+          "dimensions": 1
+        },
+        {
+          "name": "ws",
+          "kind": "fixed",
+          "dimensions": 1
+        },
+        {
+          "name": "wd",
+          "kind": "fixed",
+          "dimensions": 1
+        },
+        {
+          "name": "m1",
+          "kind": "fixed",
+          "dimensions": 1
+        },
+        {
+          "name": "m10",
+          "kind": "fixed",
+          "dimensions": 1
+        },
+        {
+          "name": "m100",
+          "kind": "fixed",
+          "dimensions": 1
+        },
+        {
+          "name": "fbfm",
+          "kind": "fixed",
+          "dimensions": 1
+        },
+        {
+          "name": "lh_moisture",
+          "kind": "fixed",
+          "dimensions": 1
+        },
+        {
+          "name": "lw_moisture",
+          "kind": "fixed",
+          "dimensions": 1
+        },
+        {
+          "name": "time_stop",
+          "kind": "fixed",
+          "dimensions": 1
+        },
+        {
+          "name": "x_ign",
+          "kind": "fixed",
+          "dimensions": 1
+        },
+        {
+          "name": "y_ign",
+          "kind": "fixed",
+          "dimensions": 1
+        },
+        {
+          "name": "t_ign",
+          "kind": "fixed",
+          "dimensions": 1
+        }
+      ]
+    },
+    "data": {
+      "coverage": "declared-generated-case; engine defaults not audited",
+      "logical_dataset_count": 1,
+      "staged_input_bytes": 184654,
+      "transferred_bytes": null,
+      "datasets": [
+        {
+          "dataset_id": "burnament-idealized-constant-landscape",
+          "version": "smoke-v1",
+          "role": "model-input",
+          "assets": [
+            {
+              "path": "burnament-smoke-inputs/landscape.tif",
+              "sha256": "441b7c4254c05c425e092816a0ccddc407e95b02f1d1f0c2715d84e5989ebb13",
+              "size_bytes": 66020
+            },
+            {
+              "path": "burnament-smoke-inputs/ws.tif",
+              "sha256": "562271493efb0cfcecef3ae286925e8787773e2ab4b2505fe3859985f0ca377d",
+              "size_bytes": 16770
+            },
+            {
+              "path": "burnament-smoke-inputs/wd.tif",
+              "sha256": "bbdc554cf51d1bb898364440c08c96aa2cdf1c7ec7acbbcbb264f146f0674597",
+              "size_bytes": 16770
+            },
+            {
+              "path": "burnament-smoke-inputs/m1.tif",
+              "sha256": "7e41de2add7a8f2bac080e012f1a41c10338c500397a62eb3bc54a5248b71092",
+              "size_bytes": 16770
+            },
+            {
+              "path": "burnament-smoke-inputs/m10.tif",
+              "sha256": "7e41de2add7a8f2bac080e012f1a41c10338c500397a62eb3bc54a5248b71092",
+              "size_bytes": 16770
+            },
+            {
+              "path": "burnament-smoke-inputs/m100.tif",
+              "sha256": "7e41de2add7a8f2bac080e012f1a41c10338c500397a62eb3bc54a5248b71092",
+              "size_bytes": 16770
+            },
+            {
+              "path": "burnament-smoke-inputs/adj.tif",
+              "sha256": "3c314cf03785740a3ae1fe5d48dc94aa979d64df3a376dbeda4701b820bcdffc",
+              "size_bytes": 16770
+            },
+            {
+              "path": "burnament-smoke-inputs/phi.tif",
+              "sha256": "3c314cf03785740a3ae1fe5d48dc94aa979d64df3a376dbeda4701b820bcdffc",
+              "size_bytes": 16770
+            },
+            {
+              "path": "burnament-smoke-inputs/elmfire.data",
+              "sha256": "0f6d727e91cc31f6016849859f1ae9cc397e832003e9a2eb1bdd8e988f334f87",
+              "size_bytes": 1244
+            }
+          ]
+        }
+      ],
+      "generated_configuration": []
+    },
+    "compute": {
+      "wall_seconds": 2.451810749946162,
+      "cpu_seconds": 1.590808,
+      "peak_process_rss_bytes": 47726592,
+      "scope": "native-local-process-tree",
+      "device": "cpu",
+      "cache_state": "uncontrolled",
+      "scope_limits": "No remote-node, GPU or aggregate-concurrent-memory accounting",
+      "hardware_id": "local-apple-arm64",
+      "architecture": "arm64",
+      "os": "Darwin",
+      "logical_cpus": 16,
+      "accelerator_seconds": null,
+      "compute_usd": null,
+      "preparation_cpu_seconds": null,
+      "training_cpu_seconds": null
+    }
+  },
+  "measurement_implementation_sha256": "ca9910a519a319b6b79596bb6eaf417ec2d10ad397f0f2fd5e466ad17a1bddec",
+  "case_sha256": "7159dd23a4490cb175d47e23840458978cea8da26cfe0f7397db3dcda403d9fc",
+  "scientific_accuracy_validated": false,
+  "eligible_for_benchmark": false
+}

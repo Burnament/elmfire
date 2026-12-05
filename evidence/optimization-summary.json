@@ -1,0 +1,312 @@
+{
+  "schema_version": "1.0.0",
+  "purpose": "exploratory-native-idealized",
+  "officially_rankable": false,
+  "analytics_report": "Burnament/analytics:evidence/exploration/native-search-20261205.json",
+  "analytics_report_sha256": "9ab8653f4c9f4092fe3ce3ee230b8f8c4d79f2435cf2afaf176caabfa27277c3",
+  "shared_data": {
+    "source_id": "gridmet",
+    "subset_sha256": "5ac88c9659741d12be2f7c0cb379d8b4c78c51967d10d4acd42d65599a104689",
+    "selection": {
+      "bbox": [
+        -105.07,
+        39.88,
+        -104.92,
+        40.03
+      ],
+      "start": "2020-08-14",
+      "end": "2020-08-16",
+      "operator": "spatial-mean-per-day-v1",
+      "purpose": "weather-conditioned idealized exploration, not a historical prediction"
+    },
+    "catalog_entry_sha256": "fd3deec489900094178872b68ab1783a477fbc2ad0d8b43c28d4a74879eebf8e",
+    "raw_values_published": false
+  },
+  "selection": {
+    "model_id": "elmfire",
+    "attempts": 18,
+    "best_by_objective": {
+      "half": {
+        "candidate_id": "half-v3",
+        "metric": "distance_half",
+        "value": 0.025112579319252037
+      },
+      "two_thirds": {
+        "candidate_id": "two_thirds-v0",
+        "metric": "distance_two_thirds",
+        "value": 0.07363126672302145
+      },
+      "largest": {
+        "candidate_id": "largest-v2",
+        "metric": "newly_burned_area_m2",
+        "value": 130625.0
+      },
+      "fastest": {
+        "candidate_id": "fastest-v3",
+        "metric": "fastest_equivalent_radius_m_s",
+        "value": 0.2550288506818768
+      },
+      "compute": {
+        "candidate_id": "compute-v1",
+        "metric": "cpu_seconds",
+        "value": 1.4359389999999999
+      }
+    },
+    "officially_rankable": false
+  },
+  "native_attempts": [
+    {
+      "model_id": "elmfire",
+      "campaign": "search-20261205",
+      "candidate_id": "compute-v0",
+      "status": "completed",
+      "exit_code": 0,
+      "cpu_seconds": 1.46917,
+      "wall_seconds": 1.6705129579640925,
+      "case_sha256": "cdefc793818b7254e9ea11123316d6a3fd5a404047378e8e7a0f73def120111d",
+      "engine_commit": "f4927b7ce68cb74eb0eb117085cc920782c8644e",
+      "engine_patch_sha256": null,
+      "receipt_sha256": "57b47a9b896b2665fc9231b634647800b4baaf8b8ac8333792654d89028161f6",
+      "report_path": "results/search-20261205/compute-v0/native-run.json"
+    },
+    {
+      "model_id": "elmfire",
+      "campaign": "search-20261205",
+      "candidate_id": "compute-v1",
+      "status": "completed",
+      "exit_code": 0,
+      "cpu_seconds": 1.4359389999999999,
+      "wall_seconds": 1.7563083750428632,
+      "case_sha256": "8be6429894ebe8e4d6c5ff0c449417f3e67ba0305792d4c033b2c79a89a03422",
+      "engine_commit": "f4927b7ce68cb74eb0eb117085cc920782c8644e",
+      "engine_patch_sha256": null,
+      "receipt_sha256": "192b7ba4f785cc4b47566c7dde87d35e7cd76a2eb95dd8e35dff5a8ea6349e9e",
+      "report_path": "results/search-20261205/compute-v1/native-run.json"
+    },
+    {
+      "model_id": "elmfire",
+      "campaign": "search-20261205",
+      "candidate_id": "fastest-v0",
+      "status": "completed",
+      "exit_code": 0,
+      "cpu_seconds": 1.45181,
+      "wall_seconds": 1.659423292032443,
+      "case_sha256": "78f62a6b9abb4982f263f35031af71b23f0f32c260d35df7eef857212b03b555",
+      "engine_commit": "f4927b7ce68cb74eb0eb117085cc920782c8644e",
+      "engine_patch_sha256": null,
+      "receipt_sha256": "6df3d6ef66d97888da8046f53ad3f4c768b452f9b805176811056e96ed5afcb3",
+      "report_path": "results/search-20261205/fastest-v0/native-run.json"
+    },
+    {
+      "model_id": "elmfire",
+      "campaign": "search-20261205",
+      "candidate_id": "fastest-v1",
+      "status": "completed",
+      "exit_code": 0,
+      "cpu_seconds": 1.448573,
+      "wall_seconds": 1.6492931250249967,
+      "case_sha256": "967e95608befb33185502a3652eadd57d411432905545c6741530bcd7140840f",
+      "engine_commit": "f4927b7ce68cb74eb0eb117085cc920782c8644e",
+      "engine_patch_sha256": null,
+      "receipt_sha256": "493fd98258ae85a0a333d5af1dd097aaf816f8c5698d2d8ccd2df16c8bab0dea",
+      "report_path": "results/search-20261205/fastest-v1/native-run.json"
+    },
+    {
+      "model_id": "elmfire",
+      "campaign": "search-20261205",
+      "candidate_id": "fastest-v2",
+      "status": "completed",
+      "exit_code": 0,
+      "cpu_seconds": 1.438515,
+      "wall_seconds": 1.7229510410688818,
+      "case_sha256": "910f2d051cb9ed4393af61e32b41bb83cee1bc1a19c5bc2f7cf4fba19920039c",
+      "engine_commit": "f4927b7ce68cb74eb0eb117085cc920782c8644e",
+      "engine_patch_sha256": null,
+      "receipt_sha256": "ec888fad80d1484775eb09f70966ad7a6f9830fc50d4c6a18f2c5a801743edb8",
+      "report_path": "results/search-20261205/fastest-v2/native-run.json"
+    },
+    {
+      "model_id": "elmfire",
+      "campaign": "search-20261205",
+      "candidate_id": "fastest-v3",
+      "status": "completed",
+      "exit_code": 0,
+      "cpu_seconds": 1.450094,
+      "wall_seconds": 1.7323719590203837,
+      "case_sha256": "ac208c82b22dfedcdd81d6828863e52659d89da35d9ec5a3fc7944bff58293ea",
+      "engine_commit": "f4927b7ce68cb74eb0eb117085cc920782c8644e",
+      "engine_patch_sha256": null,
+      "receipt_sha256": "5c6c5cc80448863e85bad7d86a63b4563a25b6140b24745106e00f8d0dbbdb1f",
+      "report_path": "results/search-20261205/fastest-v3/native-run.json"
+    },
+    {
+      "model_id": "elmfire",
+      "campaign": "search-20261205",
+      "candidate_id": "half-v0",
+      "status": "completed",
+      "exit_code": 0,
+      "cpu_seconds": 1.637364,
+      "wall_seconds": 4.7597682499326766,
+      "case_sha256": "b6dcdf98deb1e6ebc4500eb2566451b5e9fc18b6b753e14d567b4be3fa673ace",
+      "engine_commit": "f4927b7ce68cb74eb0eb117085cc920782c8644e",
+      "engine_patch_sha256": null,
+      "receipt_sha256": "8eb9619136ec5934f23a18602c7bf5d648daf62fa30e2efd62dbe9eecd884140",
+      "report_path": "results/search-20261205/half-v0/native-run.json"
+    },
+    {
+      "model_id": "elmfire",
+      "campaign": "search-20261205",
+      "candidate_id": "half-v1",
+      "status": "completed",
+      "exit_code": 0,
+      "cpu_seconds": 1.398609,
+      "wall_seconds": 1.6494774169987068,
+      "case_sha256": "5161338bf0bbffd7d51ac9ac31cbaa6e55bdefa4fd8b7ced0bc92a8879a69d17",
+      "engine_commit": "f4927b7ce68cb74eb0eb117085cc920782c8644e",
+      "engine_patch_sha256": null,
+      "receipt_sha256": "f9a367e2ffa89934f436df8c41c309a8988238d8237375d5649217e3030f59a3",
+      "report_path": "results/search-20261205/half-v1/native-run.json"
+    },
+    {
+      "model_id": "elmfire",
+      "campaign": "search-20261205",
+      "candidate_id": "half-v2",
+      "status": "completed",
+      "exit_code": 0,
+      "cpu_seconds": 1.452113,
+      "wall_seconds": 1.761251415940933,
+      "case_sha256": "c84dbf1f15498efd848d261cb46904a72fe77edc5116b31e4f6d93ed3a1897ed",
+      "engine_commit": "f4927b7ce68cb74eb0eb117085cc920782c8644e",
+      "engine_patch_sha256": null,
+      "receipt_sha256": "423dfa4de0e6e193a00b1f6c65d3b07b402ad6dd09ac3a706d2254ee672f14b7",
+      "report_path": "results/search-20261205/half-v2/native-run.json"
+    },
+    {
+      "model_id": "elmfire",
+      "campaign": "search-20261205",
+      "candidate_id": "half-v3",
+      "status": "completed",
+      "exit_code": 0,
+      "cpu_seconds": 1.445645,
+      "wall_seconds": 1.7448769999900833,
+      "case_sha256": "ab5eceb7fd241b7afdb1ebda666cf40c2a09f69cd829c265adc027e031f9214e",
+      "engine_commit": "f4927b7ce68cb74eb0eb117085cc920782c8644e",
+      "engine_patch_sha256": null,
+      "receipt_sha256": "aed2e8c7b3cdd6430b7433eebdf524c0f60c1c3d6af515a6a35fa4cb06564eab",
+      "report_path": "results/search-20261205/half-v3/native-run.json"
+    },
+    {
+      "model_id": "elmfire",
+      "campaign": "search-20261205",
+      "candidate_id": "largest-v0",
+      "status": "completed",
+      "exit_code": 0,
+      "cpu_seconds": 1.43245,
+      "wall_seconds": 1.7423804169520736,
+      "case_sha256": "f28c3dde6606238875c928509ef64a27365de90e49537739425a520e96fe942f",
+      "engine_commit": "f4927b7ce68cb74eb0eb117085cc920782c8644e",
+      "engine_patch_sha256": null,
+      "receipt_sha256": "1e58d2504e9f77c844ea3dab6e83b88fe51521eb2228b1d39567bc9640f960fc",
+      "report_path": "results/search-20261205/largest-v0/native-run.json"
+    },
+    {
+      "model_id": "elmfire",
+      "campaign": "search-20261205",
+      "candidate_id": "largest-v1",
+      "status": "completed",
+      "exit_code": 0,
+      "cpu_seconds": 1.4249239999999999,
+      "wall_seconds": 1.703778666909784,
+      "case_sha256": "7ff34ea43fd2a923131dbe9ef4b30d7697195702d224b04168a8e1827acbbbba",
+      "engine_commit": "f4927b7ce68cb74eb0eb117085cc920782c8644e",
+      "engine_patch_sha256": null,
+      "receipt_sha256": "5e31cb89c8619c9de60ba10ac87033082cba518b17071dff096a415d52454973",
+      "report_path": "results/search-20261205/largest-v1/native-run.json"
+    },
+    {
+      "model_id": "elmfire",
+      "campaign": "search-20261205",
+      "candidate_id": "largest-v2",
+      "status": "completed",
+      "exit_code": 0,
+      "cpu_seconds": 1.440275,
+      "wall_seconds": 1.6583856670185924,
+      "case_sha256": "232daed2540ad90828f77e2b790ff23e5dae96576c8a5f615e15d86e5dcf5de6",
+      "engine_commit": "f4927b7ce68cb74eb0eb117085cc920782c8644e",
+      "engine_patch_sha256": null,
+      "receipt_sha256": "96d4ba56a18e0a7538febcaebb931c9fbdf0b391ea91f14f5a8746c320191707",
+      "report_path": "results/search-20261205/largest-v2/native-run.json"
+    },
+    {
+      "model_id": "elmfire",
+      "campaign": "search-20261205",
+      "candidate_id": "largest-v3",
+      "status": "completed",
+      "exit_code": 0,
+      "cpu_seconds": 1.429206,
+      "wall_seconds": 1.6593147499952465,
+      "case_sha256": "54d08c565c9f4c6739a26f049eb16d7a64660841fdf141da3688ee0c858abb2d",
+      "engine_commit": "f4927b7ce68cb74eb0eb117085cc920782c8644e",
+      "engine_patch_sha256": null,
+      "receipt_sha256": "316d50b3053434d9fedcde650934fe91467680225dc8fa0062312fa1d79a6457",
+      "report_path": "results/search-20261205/largest-v3/native-run.json"
+    },
+    {
+      "model_id": "elmfire",
+      "campaign": "search-20261205",
+      "candidate_id": "two_thirds-v0",
+      "status": "completed",
+      "exit_code": 0,
+      "cpu_seconds": 1.389092,
+      "wall_seconds": 1.6249128329800442,
+      "case_sha256": "b925eec71f55b637d6aec1208d68fda1fb246e3e7211098e25ed567c51622541",
+      "engine_commit": "f4927b7ce68cb74eb0eb117085cc920782c8644e",
+      "engine_patch_sha256": null,
+      "receipt_sha256": "58c8c0f2031383d67e459f5c670e3f3c345aa9aad3efe4181cccbd08702786b5",
+      "report_path": "results/search-20261205/two_thirds-v0/native-run.json"
+    },
+    {
+      "model_id": "elmfire",
+      "campaign": "search-20261205",
+      "candidate_id": "two_thirds-v1",
+      "status": "completed",
+      "exit_code": 0,
+      "cpu_seconds": 1.4503430000000002,
+      "wall_seconds": 1.6980356669519097,
+      "case_sha256": "1291733637ebdabc4c11fa36fc3317c0524729c3d0af49a06cc84b7a0ef0c453",
+      "engine_commit": "f4927b7ce68cb74eb0eb117085cc920782c8644e",
+      "engine_patch_sha256": null,
+      "receipt_sha256": "1fa8f692a624e13c2b0690d12df3457cbc270654869e51f10061070eea8eae97",
+      "report_path": "results/search-20261205/two_thirds-v1/native-run.json"
+    },
+    {
+      "model_id": "elmfire",
+      "campaign": "search-20261205",
+      "candidate_id": "two_thirds-v2",
+      "status": "completed",
+      "exit_code": 0,
+      "cpu_seconds": 1.418798,
+      "wall_seconds": 1.6305897500133142,
+      "case_sha256": "cefac33c032a0467a82e262945a6eaa2a81956f0fb823fcea856085ac951e227",
+      "engine_commit": "f4927b7ce68cb74eb0eb117085cc920782c8644e",
+      "engine_patch_sha256": null,
+      "receipt_sha256": "c44f04e4d452841310c0a3a08a80ab2434daa2a6478598517054f771c6f54832",
+      "report_path": "results/search-20261205/two_thirds-v2/native-run.json"
+    },
+    {
+      "model_id": "elmfire",
+      "campaign": "search-20261205",
+      "candidate_id": "two_thirds-v3",
+      "status": "completed",
+      "exit_code": 0,
+      "cpu_seconds": 1.424424,
+      "wall_seconds": 1.7152413330040872,
+      "case_sha256": "05f2bf8ebd9d266757013f46fe2e5948b375c3866e5da09f2a1963d36d6f9786",
+      "engine_commit": "f4927b7ce68cb74eb0eb117085cc920782c8644e",
+      "engine_patch_sha256": null,
+      "receipt_sha256": "c517c6a9d0a4adf3d6e3a1be62242b43e0d5553d66bf34940d67bc10fed20698",
+      "report_path": "results/search-20261205/two_thirds-v3/native-run.json"
+    }
+  ],
+  "limitations": "No historical skill or financial ROI; no official acceptance. Native artifacts are local/ignored and need approved durable archival before a tournament."
+}
